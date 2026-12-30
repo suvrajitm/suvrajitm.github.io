@@ -94,7 +94,7 @@
   <div>
       
       
-      <h3>Continuum of conformational states from cryo&ndash;EM image datasets</h3>
+      <h3 id="conformations">Continuum of conformational states from cryo&ndash;EM image datasets</h3>
       <p class="sub">Beyond discrete classes — the &ldquo;space of images&rdquo; as a window into molecular motion.</p>
       <div class="prose">
         <p><strong>(a) ManifoldEM.</strong> Together with our lab team and collaborators, I worked on the ManifoldEM method to obtain a continuum of conformational states of macromolecular machines from cryo&ndash;EM data. Conventional maximum-likelihood classification methods analyze projection images to determine 3D structures across conformations, but they are limited to a small number of discrete classes. Our approach aimed to determine the full continuum of conformational states, or conformational landscape, from sufficient projection images of molecular machines (Dashti et al. 2014; Frank et al. 2016). We achieved this by analyzing the “space of images” using manifold learning.</p>
@@ -107,7 +107,7 @@
         <p>A collaborative effort using cryo&ndash;EM to capture the conformational rearrangements of ribosomal subunits during initiation</p>
       </div>
 
-      <h3>Domain motion via moments of inertia</h3>
+      <h3 id="domain-motion">Domain motion via moments of inertia</h3>
       <p class="sub">Quantitative, reproducible, comparable descriptions of how domains rotate and translate.</p>
       <div class="prose">
         <p>Molecular machines such as the ribosome undergo conformational changes during biophysical processes such as translation and protein synthesis, often driven by relative motions of their domains. These processes are studied using structural biology techniques that generate conformational snapshots, such as PDB structures, from flexible fitting of low-resolution cryo&ndash;EM density maps, X&ndash;ray crystallography, or molecular dynamics simulation trajectories. The goal was to analyze these snapshots and extract meaningful information about molecular&ndash;machine motions.</p>
@@ -126,7 +126,7 @@
   <div>
       
       
-      <h3>Dynamics and assembly of HIV&ndash;1 capsid proteins</h3>
+      <h3 id="capsid">Dynamics and assembly of HIV&ndash;1 capsid proteins</h3>
       <div class="prose">
         <p>Studied the conformational dynamics and assembly/disassembly mechanisms of HIV&ndash;1 capsid (CA) proteins using molecular dynamics simulations. The work focused on identifying structural determinants and potential inhibitors affecting capsid assembly, in collaboration with experimental groups performing NMR validation studies.</p>
           <figure class="fig solo"><div><a href="reswork/HIV2013.jpg"><img src="reswork/HIV2013.jpg" alt="Molecular dynamics snapshots and order parameters of the HIV-1 capsid protein" loading="lazy" /></a></div></figure> 
@@ -204,8 +204,18 @@
             <div id="elemID031021" style="line-height:16px;text-align:right;z-index:100000;"><script async type="text/javascript" src="//s3.tracemyip.org/vLg/lgUrl.php?pidnVar2=72612&amp;prtVar2=3&amp;stlVar2=1209&amp;rgtype=4684NR-IPIB&amp;scvVar2=12"></script><noscript><a href="https://www.tracemyip.org/website-visitors-alerts.htm"><img src="//s3.tracemyip.org/vLg/1209/4684NR-IPIB/72612/3/12/ans/" alt="Page visits alerts" referrerpolicy="no-referrer-when-downgrade" style="border:0px;"></a></noscript></div> 
             <!-- End: TraceMyIP.org Service Code //-->
       </div>
-    <p class="copy">© Suvrajit Maji · NYC · maintained 2026</p>
+    <p class="copy"><span>© Suvrajit Maji · NYC</span><span>Last updated <time id="updated" datetime="2026-12-30">December 30, 2026</time></span></p>
   </div>
 </footer>
+<script>
+/* GitHub Pages stamps every file with its deploy time, so this updates itself on each push. */
+{
+  const el = document.getElementById('updated'), d = new Date(document.lastModified);
+  if (!isNaN(d) && Date.now() - d > 5000) {
+    el.dateTime = d.toISOString();
+    el.textContent = d.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'long', timeStyle: 'short' }) + ' (New York)';
+  }
+}
+</script>
 </body>
 </html>

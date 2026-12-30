@@ -78,6 +78,45 @@
   </div>
 </section>
 
+<section class="wrap work">
+  <div class="sec-head"><h2>Selected research</h2><a href="research.html">All research</a></div>
+  <div class="cards">
+    <a href="research.html#conformations"><img src="reswork/home-cryoem.jpg" alt="Optical flow maps of a molecule in two cryo-EM projections" loading="lazy" /><h3>Conformational states from cryo&ndash;EM</h3><p>Beyond discrete classes — the &ldquo;space of images&rdquo; as a window into molecular motion.</p></a>
+    <a href="research.html#domain-motion"><img src="reswork/home-domain.jpg" alt="Rotation axes of the 30S ribosomal subunit, showing rotations of 7.9 and 16.1 degrees" loading="lazy" /><h3>Domain motion via moments of inertia</h3><p>Quantitative, reproducible, comparable descriptions of how domains rotate and translate.</p></a>
+    <a href="research.html#capsid"><img src="reswork/home-capsid.jpg" alt="HIV-1 capsid protein at 0 and 20 nanoseconds of simulation" loading="lazy" /><h3>Dynamics of HIV&ndash;1 capsid proteins</h3><p>Conformational dynamics and assembly mechanisms from molecular dynamics simulations.</p></a>
+  </div>
+</section>
+
+<section class="wrap split pubs">
+  <div><h2>Recent papers</h2><p><a href="publications.html">All selected publications</a></p></div>
+  <div class="pub-list">
+      <article class="pub">
+        <div class="yr">2026</div>
+        <div>
+          <div class="t"><a href="https://doi.org/10.1093/nar/gkag006">Structures of naked mole-rat, tuco-tuco, and guinea pig ribosomes—is rRNA fragmentation linked to translational fidelity?</a></div>
+          <div class="a"> Gutierrez-Vargas et&nbsp;al., 2026</div>
+          <div class="v"><span class="venue">Nucleic Acids Research</span><span>research article</span><span>methods, collaboration</span></div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="yr">2025</div>
+        <div>
+          <div class="t"><a href="https://doi.org/10.1038/s41586-025-09104-w">Ku limits RNA-induced innate immunity to allow Alu expansion in primates.</a></div>
+          <div class="a">Zhu et&nbsp;al., 2025</div>
+          <div class="v"><span class="venue">Nature</span><span>research article</span><span>collaboration</span></div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="yr">2024</div>
+        <div>
+          <div class="t"><a href="https://doi.org/10.1038/s41467-024-46429-y">Structure-based prediction and characterization of photo-crosslinking in native protein–RNA complexes.</a></div>
+          <div class="a">Feng et&nbsp;al., 2024</div>
+          <div class="v"><span class="venue">Nature Communications</span><span>methods</span></div>
+        </div>
+      </article>
+  </div>
+</section>
+
 <section class="wrap path">
   <div class="split">
     <h2>Path so far</h2>
@@ -128,8 +167,18 @@
             <div id="elemID031021" style="line-height:16px;text-align:right;z-index:100000;"><script async type="text/javascript" src="//s3.tracemyip.org/vLg/lgUrl.php?pidnVar2=72612&amp;prtVar2=3&amp;stlVar2=1209&amp;rgtype=4684NR-IPIB&amp;scvVar2=12"></script><noscript><a href="https://www.tracemyip.org/website-visitors-alerts.htm"><img src="//s3.tracemyip.org/vLg/1209/4684NR-IPIB/72612/3/12/ans/" alt="Page visits alerts" referrerpolicy="no-referrer-when-downgrade" style="border:0px;"></a></noscript></div> 
             <!-- End: TraceMyIP.org Service Code //-->
       </div>
-    <p class="copy">© Suvrajit Maji · NYC · maintained 2026</p>
+    <p class="copy"><span>© Suvrajit Maji · NYC</span><span>Last updated <time id="updated" datetime="2026-12-30">December 30, 2026</time></span></p>
   </div>
 </footer>
+<script>
+/* GitHub Pages stamps every file with its deploy time, so this updates itself on each push. */
+{
+  const el = document.getElementById('updated'), d = new Date(document.lastModified);
+  if (!isNaN(d) && Date.now() - d > 5000) {
+    el.dateTime = d.toISOString();
+    el.textContent = d.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'long', timeStyle: 'short' }) + ' (New York)';
+  }
+}
+</script>
 </body>
 </html>

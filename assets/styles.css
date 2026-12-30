@@ -64,6 +64,18 @@ a:hover { text-decoration-thickness: 2px; }
 .lhead { left: 0; bottom: -5%; --c: var(--orange); }
 .ribo figcaption { margin-top: 44px; font-size: 14.5px; line-height: 1.45; color: var(--soft); }
 
+.hero h1 { font-size: clamp(31px, 3.4vw, 44px); }
+
+/* Home: research cards */
+.work { padding-bottom: clamp(36px, 4.5vw, 64px); }
+.sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 22px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.cards a { color: var(--ink); text-decoration: none; }
+.cards img { width: 100%; aspect-ratio: 1.7; object-fit: contain; background: #fff; border: 1px solid var(--rule); }
+.cards h3 { margin: 16px 0 8px; }
+.cards a:hover h3 { color: var(--link); text-decoration: underline; text-decoration-thickness: 2px; }
+.cards p { margin: 0; color: var(--soft); font-size: 16px; line-height: 1.5; }
+
 /* Blue fields */
 .band, .page-head, .foot { background: var(--field); color: var(--on); }
 .band a, .page-head a, .foot a { color: var(--on); }
@@ -173,7 +185,7 @@ li::marker { color: var(--link); }
 .foot-name { font-weight: 700; font-size: 20px; margin-bottom: 6px !important; }
 #container { display: flex; align-items: center; gap: 16px; max-width: 340px; }
 #container > div { flex: 0 1 auto; max-width: 150px; }
-.copy { grid-column: 1 / -1; padding-top: 18px; border-top: 1px solid rgb(255 255 255 / .3); font-size: 14.5px; }
+.copy { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; grid-column: 1 / -1; padding-top: 18px; border-top: 1px solid rgb(255 255 255 / .3); font-size: 14.5px; }
 
 @media (max-width: 860px) {
   .topbar .wrap { flex-wrap: wrap; padding-top: 12px; }
@@ -193,6 +205,7 @@ li::marker { color: var(--link); }
   .topbar nav a { line-height: 38px; border-bottom-width: 3px; margin: 0; }
   .gal > div { gap: 20px 12px; }
   .gal figure { flex-basis: calc(var(--r) * 180px); }
+  .cards { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .art-row { grid-template-columns: 1fr 1fr; }
   .art-row a:first-child { grid-column: 1 / -1; }
   .contact, .foot .wrap, .fig > div { grid-template-columns: minmax(0, 1fr); }
