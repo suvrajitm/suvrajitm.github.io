@@ -1,6 +1,4 @@
-/* Suvrajit Maji — personal site
-   Colors come from the ribosome figures: large subunit blue, small subunit
-   yellow, head orange. Change them once here. */
+/* Suvrajit Maji — personal site. Change the colors once here. */
 :root {
   color-scheme: light dark;
   --bg:    light-dark(#ffffff, #0e1a26);
@@ -45,25 +43,14 @@ a:hover { text-decoration-thickness: 2px; }
 /* Home: opening */
 .hero { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; padding-block: clamp(28px, 4vw, 56px); }
 .who { display: flex; align-items: center; gap: 18px; margin-bottom: 30px; }
-.who img { width: 104px; border-radius: 50%; }
 .who p { margin: 0; line-height: 1.45; color: var(--soft); }
 .who strong { display: block; font-size: 21px; color: var(--ink); }
 .tagline { font-size: 20px; line-height: 1.45; margin: 22px 0; }
 .affil { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; font-size: 15px; color: var(--soft); }
-.ribo { margin: 0; }
-.ribo-stage { position: relative; }
-.ribo-stage img { width: 100%; }
-.ribo-stage .alt { position: absolute; inset: 0; opacity: 0; animation: ratchet 5s steps(1) infinite; }
-.ribo-stage img:first-child { animation: ratchet 5s steps(1) -2.5s infinite; }
-@keyframes ratchet { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
-.ribo-stage span { position: absolute; font-size: 14px; font-weight: 600; line-height: 1.2; }
-.ribo-stage span::before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 7px; background: var(--c); }
-.l50 { left: 0; top: 14%; --c: #1366a8; }
-.lbody { right: 0; top: 6%; --c: #e3d600; }
-.lhead { left: 0; bottom: -5%; --c: var(--orange); }
-.ribo figcaption { margin-top: 44px; font-size: 14.5px; line-height: 1.45; color: var(--soft); }
 
 .hero h1 { font-size: clamp(31px, 3.4vw, 44px); }
+
+.portrait { width: 100%; max-width: 460px; justify-self: end; }
 
 /* Blue fields */
 .band, .page-head, .foot { background: var(--field); color: var(--on); }
@@ -174,7 +161,7 @@ li::marker { color: var(--link); }
   .topbar nav a { line-height: 44px; }
   .hero, .band .wrap, .page-head .wrap, .split, .era { grid-template-columns: minmax(0, 1fr); }
   .page-head .btn, .page-head .soc { justify-self: start; }
-  .ribo { max-width: 520px; }
+  .portrait { order: -1; justify-self: start; max-width: 260px; }
   .era > header { position: static; }
   .split > span:empty { display: none; }
 }
@@ -189,9 +176,5 @@ li::marker { color: var(--link); }
   .entry > *, .entry .when, .entry .what { grid-column: 1; grid-row: auto; }
   .pub { grid-template-columns: 62px 1fr; }
   .links { columns: 1; }
-  .who img { width: 84px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .ribo-stage img { animation: none !important; }
 }
 @media print { .topbar, #container { display: none; } }
