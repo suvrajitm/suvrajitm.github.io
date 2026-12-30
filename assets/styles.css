@@ -41,16 +41,16 @@ a:hover { text-decoration-thickness: 2px; }
 .topbar nav a:focus-visible { outline-offset: -3px; }
 
 /* Home: opening */
-.hero { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; padding-block: clamp(28px, 4vw, 56px); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(24px, 4vw, 64px); align-items: center; padding-block: clamp(28px, 4vw, 56px); }
 .who { display: flex; align-items: center; gap: 18px; margin-bottom: 30px; }
 .who p { margin: 0; line-height: 1.45; color: var(--soft); }
 .who strong { display: block; font-size: 21px; color: var(--ink); }
 .tagline { font-size: 20px; line-height: 1.45; margin: 22px 0; }
 .affil { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; font-size: 15px; color: var(--soft); }
 
-.hero h1 { font-size: clamp(31px, 3.4vw, 44px); }
+.hero h1 { text-wrap: pretty; font-size: clamp(31px, 3.4vw, 44px); }
 
-.portrait { width: 100%; max-width: 460px; justify-self: end; }
+.portrait { width: 280px; }
 
 /* Blue fields */
 .band, .page-head, .foot { background: var(--field); color: var(--on); }
@@ -161,7 +161,7 @@ li::marker { color: var(--link); }
   .topbar nav a { line-height: 44px; }
   .hero, .band .wrap, .page-head .wrap, .split, .era { grid-template-columns: minmax(0, 1fr); }
   .page-head .btn, .page-head .soc { justify-self: start; }
-  .portrait { order: -1; justify-self: start; max-width: 260px; }
+  .portrait { order: -1; width: 170px; }
   .era > header { position: static; }
   .split > span:empty { display: none; }
 }
