@@ -244,32 +244,14 @@ hr { border: none; border-top: 1px solid var(--rule); margin: 2.2em 0; }
 .contact .col p { margin: 0; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.6; }
 @media (max-width: 640px) { .contact { grid-template-columns: 1fr; } }
 
-/* ----- Affiliations strip ----- */
-.affiliations {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  align-items: center;
-  font-family: var(--mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.04em;
-  color: var(--muted);
-  margin-top: 8px;
-}
-.affiliations .tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 4px 10px;
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  background: var(--paper);
-  color: var(--ink-soft);
-}
-.affiliations .tag .dot {
-  width: 5px; height: 5px; border-radius: 50%;
-  background: var(--accent);
-}
+/* ----- Affiliations: now and previously ----- */
+.affil { margin: 22px 0 0; font-size: 0.9rem; line-height: 1.55; color: var(--ink-soft); }
+.affil div { display: grid; grid-template-columns: 92px minmax(0, 1fr); }
+.affil div + div { margin-top: 4px; }
+.affil dt { color: var(--accent); font-weight: 500; }
+.affil dd { margin: 0; }
+.affil span { white-space: nowrap; }
+.affil span:not(:last-child)::after { content: " ·"; color: var(--muted); }
 
 /* ----- Pills / chips ----- */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
@@ -532,7 +514,7 @@ hr { border: none; border-top: 1px solid var(--rule); margin: 2.2em 0; }
   margin: 16px 0 0;
 }
 .hero .quote { font-size: 1.08rem; font-style: italic; color: var(--muted); }
-.hero .affiliations { margin-top: 20px; }
+
 
 /* ----- Now ----- */
 .now {
