@@ -156,6 +156,17 @@
       <span>© Suvrajit Maji</span>
       <span><a href="publications.html">→ Full publications</a></span>
       <span>Last updated <time id="updated" datetime="2026-12-30">December 30, 2026</time></span>
+<script>
+/* Keep this above the TraceMyIP code: its badge attaches to the last script on the page. */
+/* GitHub Pages stamps every file with its deploy time, so this updates itself on each push. */
+{
+  const el = document.getElementById('updated'), d = new Date(document.lastModified);
+  if (!isNaN(d) && Date.now() - d > 5000) {
+    el.dateTime = d.toISOString();
+    el.textContent = d.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'long', timeStyle: 'short' }) + ' (New York)';
+  }
+}
+</script>
       <div id="container">
             <div style="display:flex; justify-content:left;"><script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=100&t=n&d=aNjse364HlkoN5Md08SgBTn96q6FoB2xAvmbvYQSDJQ&co=2d78ad&cmo=3acc3a&cmn=ff5353&ct=ffffff'></script></div>
             <!-- Start: Copyright 2024 TraceMyIP.org Service Code (032236-08032024)- DO NOT MODIFY //-->
@@ -167,15 +178,5 @@
 
   </section>
 </main>
-<script>
-/* GitHub Pages stamps every file with its deploy time, so this updates itself on each push. */
-{
-  const el = document.getElementById('updated'), d = new Date(document.lastModified);
-  if (!isNaN(d) && Date.now() - d > 5000) {
-    el.dateTime = d.toISOString();
-    el.textContent = d.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'long', timeStyle: 'short' }) + ' (New York)';
-  }
-}
-</script>
 </body>
 </html>

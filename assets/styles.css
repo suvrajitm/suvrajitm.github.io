@@ -712,7 +712,7 @@ mark { background: var(--highlight); color: inherit; padding: 0 0.1em; border-ra
 
 /* ----- Footer details ----- */
 .foot { flex-wrap: wrap; gap: 14px 28px; }
-.foot #container { display: flex; align-items: center; gap: 14px; }
+.foot #container { display: flex; align-items: flex-start; gap: 14px; }
 .foot #container > div { max-width: 150px; }
 
 /* On phones: photo and name first, then the page, then the details */
