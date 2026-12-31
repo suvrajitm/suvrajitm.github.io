@@ -245,13 +245,12 @@ hr { border: none; border-top: 1px solid var(--rule); margin: 2.2em 0; }
 @media (max-width: 640px) { .contact { grid-template-columns: 1fr; } }
 
 /* ----- Affiliations: now and previously ----- */
-.affil { margin: 22px 0 0; font-size: 0.9rem; line-height: 1.55; color: var(--ink-soft); }
-.affil div { display: grid; grid-template-columns: 92px minmax(0, 1fr); }
-.affil div + div { margin-top: 4px; }
-.affil dt { color: var(--accent); font-weight: 500; }
-.affil dd { margin: 0; }
-.affil span { white-space: nowrap; }
-.affil span:not(:last-child)::after { content: " ·"; color: var(--muted); }
+.affil { margin: 22px 0 0; font-family: var(--mono); font-size: 0.7rem; line-height: 1.5; color: var(--ink-soft); }
+.affil div { display: grid; grid-template-columns: 88px minmax(0, 1fr); align-items: baseline; }
+.affil div + div { margin-top: 8px; }
+.affil dt { color: var(--muted); }
+.affil dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.affil span { white-space: nowrap; padding: 3px 8px; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); }
 
 /* ----- Pills / chips ----- */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
